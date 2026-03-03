@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eu Escolho Você</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tela Inicial -->
+    <div id="scene-initial" class="scene active">
+        <div class="content">
+            <h1 class="fade-in-text">E se a gente tivesse se conhecido em outro universo?</h1>
+            <button class="discover-btn" onclick="nextScene()">Descobrir</button>
+        </div>
+    </div>
+
+    <!-- Cena 1 - Cyberpunk -->
+    <div id="scene-cyberpunk" class="scene">
+        <div class="cyberpunk-bg">
+            <div class="neon-lines"></div>
+            <div class="cyberpunk-grid"></div>
+        </div>
+        <div class="content">
+            <p class="scene-text">Em um mundo cheio de ruído e luzes artificiais…<br>eu ainda reconheceria você.</p>
+            <button class="next-btn" onclick="nextScene()">Próximo</button>
+        </div>
+    </div>
+
+    <!-- Cena 2 - Medieval -->
+    <div id="scene-medieval" class="scene">
+        <div class="medieval-bg">
+            <div class="golden-particles"></div>
+        </div>
+        <div class="content">
+            <p class="scene-text">Entre batalhas e destinos escritos por outros…<br>eu ainda escolheria caminhar ao seu lado.</p>
+            <button class="next-btn" onclick="nextScene()">Próximo</button>
+        </div>
+    </div>
+
+    <!-- Cena 3 - Espacial -->
+    <div id="scene-space" class="scene">
+        <div class="space-bg">
+            <div class="stars"></div>
+        </div>
+        <div class="content">
+            <div class="final-text">
+                <p>Não importa o universo.</p>
+                <p>Não importa o tempo.</p>
+                <p>Não importa a distância.</p>
+                <br>
+                <p>Se a vida ficar pesada…</p>
+                <p>eu quero ser alguém que você pode confiar.</p>
+                <br>
+                <p>Porque o que eu sinto por você</p>
+                <p>não é impulso.</p>
+                <br>
+                <p>É escolha.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
